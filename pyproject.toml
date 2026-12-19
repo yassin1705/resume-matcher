@@ -1,0 +1,14 @@
+[project]
+name = "resum-matcher"
+version = "0.1.0"
+description = "CV ranking with TF-IDF, multilingual MiniLM and hybrid scoring"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "ipykernel>=7.3.0",
+    "matplotlib>=3.10.9",
+    "pandas>=2.3.3",
+    "pymupdf>=1.28.2",
+    "scikit-learn>=1.7.2",
+    "sentence-transformers>=5,<7",
+]
